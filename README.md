@@ -102,7 +102,7 @@ The riskiest 20% of orders had a 19.3% bad-review rate vs 6.1% for the safest 20
 |---|---|
 | ![Delay vs score](notebooks/images/02_delay_vs_score.png) | ![States](notebooks/images/03_states.png) |
 | ![Seller concentration](notebooks/images/05_seller_pareto.png) | ![Model coefficients](notebooks/images/10_coefficients.png) |
-| ![Themes by category](images/12_theme_by_category.png) | ![Excel report](images/excel_read_me.png) |
+| ![Themes by category](notebooks/images/12_theme_by_category.png) | ![Excel report](images/excel_read_me.png) |
 
 ---
 
